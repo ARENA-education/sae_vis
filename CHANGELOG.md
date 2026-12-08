@@ -10,6 +10,7 @@ not on PyPI.
 
 * Support transformer-lens 3: the pin is now `transformer-lens>=2,<4`.
 * Relax the `jaxtyping` pin to `>=0.2.28` and the `datasets` pin to `>=2`.
+* Allow einops 0.8: the pin is now `einops>=0.7` (`^0.7.0` meant `<0.8`).
 * Fix the prompt-centric view shifting activations one token relative to their labels when the tokenizer adds BOS
   (e.g. GPT-2 under transformers 5): `get_prompt_data` now encodes the prompt with `add_special_tokens=False`
   ([#5](https://github.com/ARENA-education/sae_vis/issues/5)).

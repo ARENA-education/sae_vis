@@ -9,7 +9,7 @@ license = "MIT"
 [tool.poetry.dependencies]
 python = "^3.10"
 torch = "^2.0.0"
-einops = "^0.7.0"
+einops = ">=0.7.0"
 datasets = ">=2.0.0"
 dataclasses-json = "^0.6.4"
 jaxtyping = ">=0.2.28"
