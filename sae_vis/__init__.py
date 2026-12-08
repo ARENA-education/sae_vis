@@ -1,4 +1,4 @@
-__version__ = "0.3.7+arena.2"
+__version__ = "0.3.7+arena.3"
 
 from .data_fetching_fns import *
 from .data_storing_fns import *
