@@ -1,7 +1,12 @@
 import sae_lens
 import transformer_lens
 
-TL_HAS_HOOKED_TRANSFORMER = hasattr(transformer_lens, "HookedTransformer")
+# Not hasattr(): TransformerLens 4.5 raises ImportError (not AttributeError) for names 4.0 removed.
+try:
+    transformer_lens.HookedTransformer
+    TL_HAS_HOOKED_TRANSFORMER = True
+except (ImportError, AttributeError):
+    TL_HAS_HOOKED_TRANSFORMER = False
 
 
 def test_import_sae_vis():
